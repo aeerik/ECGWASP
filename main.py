@@ -27,7 +27,7 @@ today = date.today()
 
 ######################################################
 name = "Erik"
-run = "Baserun"
+run = "Baserun_noscheduler_WD0.3"
 
 tag = str(today) + "_" + name + "_" + run
 #####################################################
@@ -44,9 +44,9 @@ torch.manual_seed(seed)
 """
 TASK: Adapt the following hyperparameters if necessary
 """
-learning_rate = 1e-2  
-weight_decay = 1e-1  
-num_epochs = 5
+learning_rate = 1e-6  
+weight_decay = 0.3  
+num_epochs = 100
 batch_size = 32
 
 # Set device
@@ -110,7 +110,7 @@ tqdm.write("Done!\n")
 """
 OPTIONAL: define a learning rate scheduler; Insert your code here
 """
-lr_scheduler = True
+lr_scheduler = False
 
 if lr_scheduler:
     scheduler = torch.optim.lr_scheduler.StepLR(optimizer, step_size=10, gamma=0.1)
