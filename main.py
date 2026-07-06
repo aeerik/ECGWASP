@@ -27,7 +27,7 @@ today = date.today()
 
 ######################################################
 name = "Erik"
-run = "Baserun_noscheduler_WD0.3"
+run = "Baserun_noscheduler_WD0.1"
 
 tag = str(today) + "_" + name + "_" + run
 #####################################################
@@ -45,7 +45,7 @@ torch.manual_seed(seed)
 TASK: Adapt the following hyperparameters if necessary
 """
 learning_rate = 1e-6  
-weight_decay = 0.3  
+weight_decay = 0.1  
 num_epochs = 100
 batch_size = 32
 

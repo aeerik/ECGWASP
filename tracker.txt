@@ -3,3 +3,4 @@
 2026-07-05_Erik_Baserun_noscheduler | AUC=0.9886 | AP=0.9747 | F1=0.9345 | ACC=0.9610 | PREC=0.9298 | REC=0.9392
 2026-07-05_Erik_Baserun_noscheduler_WD0.3 | AUC=0.9886 | AP=0.9746 | F1=0.9345 | ACC=0.9610 | PREC=0.9298 | REC=0.9392
 2026-07-05_Erik_Baserun_noscheduler_WD0.3 | AUC=0.9868 | AP=0.9723 | F1=0.9369 | ACC=0.9630 | PREC=0.9466 | REC=0.9274
+2026-07-06_Erik_Baserun_noscheduler_WD0.1 | AUC=0.9869 | AP=0.9725 | F1=0.9353 | ACC=0.9620 | PREC=0.9433 | REC=0.9274
